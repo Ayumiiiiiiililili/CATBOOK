@@ -1,0 +1,102 @@
+:root {
+  --cor-principal: #b4905c;
+  --cor-secundaria: #fff6e5;
+  --cor-fundo: #ffefd5;
+  --texto: #251d12;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--texto);
+     display: flex;
+     flex-direction: column; 
+    transition: .5s;
+    }
+
+.btn-acessibilidade {
+  position: fixed;
+  bottom: 130px; /* Acima do botão do gatinho */
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: var(--cor-principal);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 26px;
+  cursor: pointer;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.3s ease;
+}
+
+.btn-acessibilidade:hover {
+  background-color: #674f2b;
+}
+
+.menu-acessibilidade {
+  display: none;
+  position: absolute;
+  bottom: 130px; /* Ajuste proporcional ao botão */
+  right: 20px;
+  background-color: #fbd9cf;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 8px;
+  z-index: 1000;
+  width: 160px;
+}
+
+    .menu-acessibilidade button {
+      display: block;
+      width: 100%;
+      margin: 6px 0;
+      padding: 10px;
+        background: var(--cor-principal);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background-color 0.3s;
+    }
+
+    .menu-acessibilidade button:hover {
+      background: #674f2b
+    }
+
+    .modo-escuro {
+      background-color: #111;
+      color: #fff;
+    }
+
+body.fonte-grande, body.fonte-grande * {
+  font-size: 1.15em !important;
+}
+
+body.fonte-grande input,
+body.fonte-grande textarea,
+body.fonte-grande button,
+body.fonte-grande select,
+body.fonte-grande label,
+body.fonte-grande a,
+body.fonte-grande .book-title,
+body.fonte-grande .user,
+body.fonte-grande .comment,
+body.fonte-grande .rating,
+body.fonte-grande .favoritados,
+body.fonte-grande .ana-clara,
+body.fonte-grande .info-do-user,
+body.fonte-grande .bio {
+  font-size: 1.15em !important;
+}
+
+body.fonte-grande .info-do-user,
+body.fonte-grande .bio {
+  font-size: 1.35em !important;
+}

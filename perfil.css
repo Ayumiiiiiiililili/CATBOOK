@@ -1,0 +1,72 @@
+/* Estilos básicos para perfil.php, combinando com o tema existente */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: var(--cor-fundo, #ffefd5);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 20px;
+  background: linear-gradient(90deg,#fff 0%, #fff0 100%);
+  border-bottom: 1px solid #eee;
+}
+
+header .logo { display:flex; align-items:center; gap:10px; }
+header .logo img { height:48px; }
+header h1 { font-size:1.2rem; margin:0; color:#4f2b26; }
+
+.navbar-search {
+  margin-left: 12px;
+  flex: 1;
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+.navbar-search input[type="text"] {
+  flex:1;
+  padding:8px 10px;
+  border-radius:6px;
+  border:1px solid #d8cbb9;
+  background:#fff;
+}
+.navbar-search button {
+  padding:8px 12px;
+  background:#4f2b26;
+  color:#fff;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+nav {
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+nav a { color:#4f2b26; text-decoration:none; padding:6px 8px; border-radius:6px; }
+nav a:hover { background:#f3e7df; }
+
+.dropdown { position:relative; }
+.dropdown-content { display:none; position:absolute; background:#fff; box-shadow:0 6px 18px rgba(0,0,0,0.08); padding:8px; border-radius:6px; right:0; }
+.dropdown:hover .dropdown-content { display:block; }
+.dropdown-content a { display:block; padding:6px 10px; color:#4f2b26; }
+
+main { max-width:900px; margin:32px auto; padding:18px; }
+
+.profile-top { display:flex; gap:18px; align-items:center; }
+.profile-top img { width:120px; height:120px; border-radius:50%; object-fit:cover; border:3px solid #4f2b26; }
+.profile-top h2 { margin:0; color:#4f2b26; }
+
+.resenhas article { margin-bottom:12px; padding-bottom:12px; border-bottom:1px solid #eee; }
+
+@media (max-width:768px) {
+  header { flex-wrap:wrap; }
+  .navbar-search { order:3; width:100%; margin-top:8px; }
+  nav { order:2; width:100%; justify-content:flex-end; }
+  main { padding:12px; }
+}

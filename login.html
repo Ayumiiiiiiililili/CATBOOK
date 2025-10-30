@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de Login</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/tema.css">
+    <link rel="stylesheet" href="css/acessibilidade.css">
+</head>
+<body>
+    <form action="tela_login.php" method="post" id='form-login'>
+      <div class="telaLogin">
+          <img class="imglogin" src="img/image-removebg-preview (2).png" alt="">
+          <input type="text" id="email" name="email" class="input" placeholder="Email">
+          <div style="position:relative;">
+            <input type="password" id="senha" name="senha" class="input" placeholder="Senha">
+            <button type="button" id="toggleSenha" style="position:absolute; right:10px; top:50%; transform:translateY(-50%); background:none; border:none; cursor:pointer; padding:0;">
+                <img id="iconeSenha" src="img/gato mascara-login2.png" alt="Mostrar senha" style="height:45px; align-items: center; display: block; margin: 0 auto 14px auto;">
+            </button>
+          </div>
+          <input type="hidden" name="submit" value="Enviar">
+          <button type="submit" id="btEnviar" class="btEnviar">Enviar</button>
+          <a class="btVoltar" href="homepage.php" class="a">Voltar</a>
+          <div class="Criarconta" style="text-align:center;">
+            <a class="a" href="cadastro1.php" >Criar uma conta Cliente</a>
+          </div>
+      </div>
+    </form>
+
+  <!-- Botão de alternância de tema -->
+  <div class="tema">
+    <div class="modo" id="modo">
+      <div class="indicador">
+        <img src="img/icone tema.png" alt="Alternar tema" style="width: 100%; height: 100%;">
+      </div>
+    </div>
+  </div>
+
+  <button class="btn-acessibilidade" onclick="toggleMenu()">
+    <img src="img/acessibilidade.png" alt="Acessibilidade" style="width: 100%; border-radius: 50px;">
+  </button>
+
+  <div class="menu-acessibilidade" id="menuAcessibilidade">
+    <button onclick="aumentarFonte()">🔡 Aumentar Fonte</button>
+    <button id="btnLeituraHover" onclick="toggleLeituraHover()">🔊 Ativar Leitura ao Mouse</button>
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app' );
+</script>
+
+  </div>
+
+    <script src="js/login.js"></script>
+    <script src="js/tema.js"></script>
+    <script src="js/acessibilidade.js"></script>
+</body>
+</html>

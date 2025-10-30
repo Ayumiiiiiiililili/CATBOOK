@@ -1,0 +1,8 @@
+fieldset{margin:1% auto;}
+table{ margin-top: 20px;}	
+.box-mensagem-crud{ margin-top: 10px;}
+.msg-erro{ color: red; }
+
+/* Adicione variáveis de cor se quiser padronizar, exemplo:
+:root { --cor-principal: #b4905c; --cor-secundaria: #fff6e5; --cor-fundo: #ffefd5; --texto: #251d12; }
+*/

@@ -1,0 +1,513 @@
+/* Variáveis CSS - Restauradas conforme solicitado */
+:root {
+  --cor-principal: #b4905c;
+  --cor-secundaria: #fff6e5;
+  --cor-fundo: #ffefd5;
+  --texto: #251d12;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--texto);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;  
+  padding-top: 60px;  
+  height: auto;
+  overflow: auto;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, var(--cor-principal), #674f2b);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  gap: 2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 50px;
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.logo h1 {
+  cursor: pointer;
+  font-family: cursive;
+}
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.15);
+  border-radius: 6px;
+  margin: 0 2rem;
+  flex: 1;
+  max-width: 400px;
+  min-width: 120px;
+}
+
+.navbar-search input[type="text"] {
+  padding: 8px 12px;
+  font-size: 1em;
+  border: none;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+  background: rgba(255, 255, 255, 0.85);
+  color: #333;
+}
+
+.navbar-search button {
+  padding: 8px 18px;
+  border: none;
+  background: #ffffff63;
+  color: #fff;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  font-weight: bold;  
+  transition: background 0.5s;
+}
+
+.navbar-search button:hover {
+  background: #674f2b
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  transition: right 0.3s;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.3s, background 0.2s;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  opacity: 0.8;
+  background: rgba(255,255,255,0.12);
+}
+
+/* HAMBURGUER MENU */
+.nav-toggle {
+  display: none;
+}
+
+.nav-toggle-label {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  cursor: pointer;
+  height: 40px;
+  width: 40px;
+  margin-left: 10px;
+}
+
+.nav-toggle-label span {
+  display: block;
+  height: 4px;
+  width: 28px;
+  background: white;
+  margin: 4px 0;
+  border-radius: 2px;
+  transition: .3s;
+}
+
+/* CONTAINER DA CONTA - AUMENTADO */
+.account-container {
+  max-width: 1000px; /* Aumentado de 900px */
+  margin: 120px auto 60px auto; /* Aumentada a margem inferior */
+  padding: 2.5rem; /* Aumentado o padding */
+  background: var(--cor-secundaria);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.account-container h2 {
+  text-align: center;
+  color: var(--cor-principal);
+  margin-bottom: 2rem; /* Aumentada a margem */
+  font-size: 2.2rem; /* Aumentado o tamanho da fonte */
+}
+
+.account-content {
+  display: flex;
+  gap: 2.5rem; /* Aumentado o gap */
+}
+
+/* Coluna de informações do usuário */
+.user-info-column {
+  flex: 1;
+}
+
+.account-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem; /* Aumentado o gap */
+  margin-bottom: 2.5rem; /* Aumentada a margem */
+}
+
+.avatar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem; /* Aumentado o gap */
+}
+
+.avatar img {
+  width: 160px; /* Aumentado o tamanho */
+  height: 160px; /* Aumentado o tamanho */
+  border-radius: 50%;
+  border: 3px solid var(--cor-principal);
+  object-fit: cover;
+}
+
+.change-avatar-btn {
+  padding: 0.6rem 1.2rem; /* Aumentado o padding */
+  background: var(--cor-fundo);
+  border: 1px solid var(--cor-principal);
+  border-radius: 4px;
+  color: var(--cor-principal);
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 1rem;
+}
+
+.change-avatar-btn:hover {
+  background: #fce4c3;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem; /* Aumentado o gap */
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem; /* Aumentado o gap */
+}
+
+.input-group label {
+  font-weight: bold;
+  color: var(--texto);
+  font-size: 1.1rem; /* Aumentado o tamanho da fonte */
+}
+
+.input-group input,
+.input-group textarea {
+  padding: 1rem; /* Aumentado o padding */
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: var(--cor-fundo);
+  font-size: 1.1rem; /* Aumentado o tamanho da fonte */
+  color: var(--texto);
+}
+
+.input-group textarea {
+  resize: vertical;
+  min-height: 120px; /* Aumentada a altura mínima */
+}
+
+.account-actions {
+  display: flex;
+  gap: 1.2rem; /* Aumentado o gap */
+  margin-top: 1.5rem; /* Adicionada margem superior */
+}
+
+.account-actions button {
+  flex: 1;
+  padding: 1rem; /* Aumentado o padding */
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+  font-size: 1.1rem; /* Aumentado o tamanho da fonte */
+}
+
+.save-btn {
+  background: var(--cor-principal);
+  color: white;
+}
+
+.save-btn:hover {
+  background: #9c7a4d;
+}
+
+.delete-btn {
+  background: #d9534f;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #c9302c;
+}
+
+/* Coluna de livros favoritos */
+.favorite-books-column {
+  flex: 1;
+}
+
+.favorite-books-column h3 {
+  color: var(--cor-principal);
+  margin-bottom: 2rem; /* Aumentada a margem */
+  text-align: center;
+  font-size: 1.6rem; /* Aumentado o tamanho da fonte */
+}
+
+.carousel-container {
+  position: relative;
+  margin-bottom: 1.5rem; /* Aumentada a margem */
+}
+
+.carousel {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.carousel-inner {
+  display: flex;
+  transition: transform 0.5s ease;
+  gap: 1.8rem; /* Aumentado o gap */
+}
+
+.carousel-item {
+  flex: 0 0 calc(50% - 0.9rem); /* Ajustado para o novo gap */
+  display: flex;
+  flex-direction: column;
+  background: var(--cor-fundo);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.book-cover {
+  height: 220px; /* Aumentada a altura */
+  background: linear-gradient(135deg, var(--cor-principal), #d6b98c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 3.5rem; /* Aumentado o tamanho da fonte */
+}
+
+.book-info {
+  padding: 1.2rem; /* Aumentado o padding */
+  text-align: center;
+}
+
+.book-info h4 {
+  margin-bottom: 0.7rem; /* Aumentada a margem */
+  color: var(--texto);
+  font-size: 1.2rem; /* Aumentado o tamanho da fonte */
+}
+
+.book-info p {
+  color: #5a4a32;
+  font-style: italic;
+  font-size: 1rem;
+}
+
+.carousel-control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(180, 144, 92, 0.8);
+  color: white;
+  border: none;
+  width: 45px; /* Aumentado o tamanho */
+  height: 45px; /* Aumentado o tamanho */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s;
+  z-index: 10;
+  font-size: 1.2rem; /* Aumentado o tamanho da fonte */
+}
+
+.carousel-control:hover {
+  background: var(--cor-principal);
+}
+
+.carousel-control.prev {
+  left: 12px; /* Ajustada a posição */
+}
+
+.carousel-control.next {
+  right: 12px; /* Ajustada a posição */
+}
+
+.carousel-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 0.7rem; /* Aumentado o gap */
+  margin-top: 1rem; /* Adicionada margem superior */
+}
+
+.indicator {
+  width: 14px; /* Aumentado o tamanho */
+  height: 14px; /* Aumentado o tamanho */
+  border-radius: 50%;
+  background: #d6b98c;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.indicator.active {
+  background: var(--cor-principal);
+}
+
+/* FOOTER */
+footer {
+  background-color: var(--cor-principal);
+  color: white;
+  text-align: center;
+  padding: 1.5rem; /* Aumentado o padding */
+  margin-top: auto;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  header {
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    padding: 1rem;
+  }
+
+  .logo {
+    justify-content: center;
+    margin-bottom: 0.5rem;
+  }
+
+  .navbar-search {
+    margin: 0 auto 1rem auto;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .nav-toggle-label {
+    display: flex;
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    z-index: 11;
+  }
+
+  .nav-toggle {
+    display: block;
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    width: 40px;
+    height: 40px;
+    opacity: 0;
+    z-index: 12;
+    cursor: pointer;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    background: linear-gradient(90deg, var(--cor-principal), #7d5c3d);
+    position: absolute;
+    top: 60px;
+    right: -100vw;
+    width: 70vw;
+    max-width: 280px;
+    padding: 2rem 1.5rem 1.5rem 1.5rem;
+    box-shadow: 0 6px 30px rgba(0,0,0,0.12);
+    border-radius: 8px 0 0 8px;
+    z-index: 10;
+    transition: right 0.3s;
+    gap: 1rem;
+  }
+
+  .nav-toggle:checked ~ nav {
+    right: 0;
+  }
+
+  /* Animação do ícone hambúrguer quando ativo */
+  .nav-toggle:checked + .nav-toggle-label span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .nav-toggle:checked + .nav-toggle-label span:nth-child(2) {
+    opacity: 0;
+  }
+  .nav-toggle:checked + .nav-toggle-label span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+  
+  .account-content {
+    flex-direction: column;
+  }
+  
+  .carousel-item {
+    flex: 0 0 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 0.7rem 0.7rem;
+  }
+  .logo h1 {
+    font-size: 1.3rem;
+  }
+  .logo img {
+    width: 38px;
+  }
+  .navbar-search input,
+  .navbar-search button {
+    font-size: 0.95em;
+    padding: 7px 10px;
+  }
+  nav {
+    top: 48px;
+    padding: 1rem 1rem 1rem 1rem;
+    max-width: 98vw;
+    width: 98vw;
+  }
+  
+  .account-actions {
+    flex-direction: column;
+  }
+  
+  .account-container {
+    padding: 1.5rem;
+    margin: 100px auto 40px auto;
+  }
+}
